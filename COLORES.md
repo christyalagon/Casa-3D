@@ -1,6 +1,6 @@
 # Colores y acabados · Olivo
 
-**Versión 12 · Greige cálido**  
+**Versión 13 · Mármol verde oliva**  
 Los códigos HEX en sRGB describen el color base del visor. Las texturas, la luz y la pantalla cambian el aspecto percibido. Para elegir pintura, compara muestras físicas de día y con la iluminación nocturna.
 
 Esta lista recoge el diseño de referencia. Los cambios personales guardados en el navegador permanecen en el dispositivo.
@@ -30,7 +30,9 @@ Esta lista recoge el diseño de referencia. Los cambios personales guardados en 
 | Costados y cajones de la península | `#39434D` | Azul grisáceo oscuro mate |
 | Cara exterior de la península | `#906D5D` | Nogal oscuro de veta horizontal |
 | Revestimiento sobre la encimera y en ventanas | `#906D5D` | Nogal oscuro de veta horizontal |
-| Encimeras | `#59616A` | Piedra antracita veteada y satinada |
+| Encimera de la península | `#48513B` | Mármol verde oliva oscuro satinado |
+| Encimeras de trabajo, cocción y fregadero | `#48513B` | Mármol verde oliva oscuro satinado |
+| Vetas de las encimeras | `#E4DEC8` | Marfil cálido con ramificaciones finas |
 | Grifería, zócalos y juntas | `#15191E` | Grafito mate |
 | Placa y cristales de electrodomésticos | `#0C1015` | Negro con brillo |
 | Fregadero y perfiles de electrodomésticos | `#B7BDBE` | Acero satinado |
