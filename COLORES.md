@@ -1,6 +1,6 @@
 # Colores y acabados · Olivo
 
-**Versión 13 · Mármol verde oliva**  
+**Versión 14 · Cocina y comedor**  
 Los códigos HEX en sRGB describen el color base del visor. Las texturas, la luz y la pantalla cambian el aspecto percibido. Para elegir pintura, compara muestras físicas de día y con la iluminación nocturna.
 
 Esta lista recoge el diseño de referencia. Los cambios personales guardados en el navegador permanecen en el dispositivo.
@@ -35,12 +35,16 @@ Esta lista recoge el diseño de referencia. Los cambios personales guardados en 
 | Vetas de las encimeras | `#E4DEC8` | Marfil cálido con ramificaciones finas |
 | Grifería, zócalos y juntas | `#15191E` | Grafito mate |
 | Placa y cristales de electrodomésticos | `#0C1015` | Negro con brillo |
+| Campana integrada y filtros | `#B7BDBE` | Acero inoxidable |
 | Fregadero y perfiles de electrodomésticos | `#B7BDBE` | Acero satinado |
 
 ## Salón y comedor
 
 | Elemento | Color base | Acabado |
 | --- | --- | --- |
+| Vajillero de correderas | `#906D5D` | Nogal oscuro con frentes acanalados |
+| Tiradores del vajillero | `#B39460` | Latón mate |
+| Zócalo del vajillero | `#342820` | Marrón oscuro |
 | Sofá | `#E5D7C3` | Lino |
 | Butaca de lectura | `#69704C` | Lino |
 | Alfombra | `#E1CFB1` | Lino |
