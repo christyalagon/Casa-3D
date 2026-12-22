@@ -1,6 +1,6 @@
 # Colores y acabados · Olivo
 
-**Versión 16 · Cocina Ónix**  
+**Versión 18 · Terraza**  
 Los códigos HEX en sRGB describen el color base del visor. Las texturas, la luz y la pantalla cambian el aspecto percibido. Para elegir pintura, compara muestras físicas de día y con la iluminación nocturna.
 
 Esta lista recoge el diseño de referencia. Los cambios personales guardados en el navegador permanecen en el dispositivo.
@@ -115,6 +115,16 @@ Se mantienen los electrodomésticos, el fregadero y las juntas de Olivo.
 | Cine | 2400 K |
 | Cena | 2500 K |
 | Cocina | 3200 K |
+
+## Terraza
+
+| Elemento | Color base | Acabado |
+| --- | --- | --- |
+| Revestimiento del muro | `#E2DCCF` | Blanco cal mate |
+| Perfil inferior | `#665147` | Bronce oscuro |
+| Frentes y laterales del cajón | `#C7BAA5` | Arena mate estriado |
+| Juntas y tiradores | `#3B3530` | Café oscuro |
+| Cuerpo interior | `#B37650` | Ocre satinado |
 
 ## Otros acabados de referencia
 
