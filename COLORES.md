@@ -1,6 +1,6 @@
 # Colores y acabados · Olivo
 
-**Versión 15 · Calefacción**  
+**Versión 16 · Cocina Ónix**  
 Los códigos HEX en sRGB describen el color base del visor. Las texturas, la luz y la pantalla cambian el aspecto percibido. Para elegir pintura, compara muestras físicas de día y con la iluminación nocturna.
 
 Esta lista recoge el diseño de referencia. Los cambios personales guardados en el navegador permanecen en el dispositivo.
@@ -21,7 +21,21 @@ Esta lista recoge el diseño de referencia. Los cambios personales guardados en 
 
 **Pavimento general** · Dynamic Natural, cerámico efecto madera de 20 × 120 cm, referencia 89534232. Tono medio de la textura digital `#C3A07F`. El multiplicador `#FFFFFF` conserva los colores de la textura.
 
-## Cocina
+## Cocina · Ónix
+
+| Elemento | Color base | Acabado |
+| --- | --- | --- |
+| Frentes, columnas y península | `#302F2E` | Roble teñido de negro mate, veta vertical |
+| Grifo y perfiles finos de cajones y encimera | `#C99F62` | Latón satinado |
+| Encimera y frente de trabajo | `#48513B` | Mármol verde oliva satinado |
+| Contornos de ventana y retorno del fregadero | `#E4DDCF` | Piedra clara cálida |
+| Variante Piedra clara · frente de trabajo | `#E4DDCF` | Piedra clara cálida |
+| Variante Todo negro · revestimiento | `#302F2E` | Efecto roble negro |
+| Variante Altos arena · muebles superiores | `#D2C5B1` | Arena mate |
+
+Se mantienen los electrodomésticos, el fregadero y las juntas de Olivo.
+
+## Cocina · Olivo
 
 | Elemento | Color base | Acabado |
 | --- | --- | --- |
