@@ -1,6 +1,6 @@
 # Colores y acabados · Olivo
 
-**Versión 14 · Cocina y comedor**  
+**Versión 15 · Calefacción**  
 Los códigos HEX en sRGB describen el color base del visor. Las texturas, la luz y la pantalla cambian el aspecto percibido. Para elegir pintura, compara muestras físicas de día y con la iluminación nocturna.
 
 Esta lista recoge el diseño de referencia. Los cambios personales guardados en el navegador permanecen en el dispositivo.
@@ -109,7 +109,10 @@ Esta lista recoge el diseño de referencia. Los cambios personales guardados en 
 | Paredes y techos sin personalizar | `#F6F5F0` | Blanco neutro |
 | Revestimientos de baño | `#C9C8C4` | Porcelánico gris claro |
 | Sanitarios y platos de ducha | `#F5F3ED` | Blanco satinado |
-| Escalera, barandilla y radiadores | `#F6F5F0` | Blanco neutro |
+| Escalera y barandilla | `#F6F5F0` | Blanco neutro |
+| Radiadores Dubal 60 | `#F6F5F0` | Blanco neutro |
+| Radiadores toalleros | `#F6F5F0` | Blanco neutro |
+| Válvulas de calefacción | `#B4B3AD` | Metal satinado |
 | Fachada | `#F6DFB4` | Arena |
 | Zócalo de piedra | `#C8C3B9` | Gris cálido |
 | Remates exteriores | `#D4C3A5` | Piedra caliza |
